@@ -6,37 +6,62 @@ using System.Threading.Tasks;
 
 namespace opps_examples
 {
-
-
-    public class employee
+    public class student
     {
-        int eid;
-        string ename;
-        Double esal;
-        public employee()
+        int sid;
+        string sname;
+        Double sfee;
+
+        public student()
         {
-            eid = 111;
-            ename = "rama";
-            esal = 30000;
-
+            sid = 1234;
+            sname = "rama";
+            sfee = 50000;
         }
-        public employee(int eid, string ename, Double esal)
+        public student(int sid, string sname, Double sfee)
         {
-
-          this.  eid = eid;
-            this.ename = ename;
-            this.esal = esal;
+            this.sid = sid;
+            this.sname = sname;
+            this.sfee = sfee;
         }
-        public void Displayemp()
+        public void displaystudentdetals()
         {
-
-            Console.WriteLine("emp id is:" + this.eid);
-            Console.WriteLine("emp name is :" + this.ename);
-            Console.WriteLine("emp salary is:" + this.esal);
+            Console.WriteLine("student id is:" + sid);
+            Console.WriteLine("Student Name is:" + sname);
+            Console.WriteLine("Stident fee is :" + sfee);
         }
-
 
     }
+
+        //public class employee
+        ////    int eid;
+        //    string ename;
+        //    Double esal;
+
+        //    public employee()
+        //    {
+        //        eid = 111;
+        //        ename = "rama";
+        //        esal = 30000;
+
+        //    }
+        //    public employee(int eid, string ename, Double esal)
+        //    {
+
+        //        this.  eid = eid;
+        //        this.ename = ename;
+        //        this.esal = esal;
+        //    }
+        //    public void Displayemp()
+        //    {
+
+        //        Console.WriteLine("emp id is:" +this. eid);
+        //        Console.WriteLine("emp name is :" +this. ename);
+        //        Console.WriteLine("emp salary is:" +this. esal);
+        //    }
+
+
+        //}
 
 
 
@@ -73,10 +98,19 @@ namespace opps_examples
             static void Main(string[] args)
             {
 
-               employee emp = new employee();
-              emp.Displayemp();
-              employee  emp2= new employee();
-              emp2.Displayemp();
+
+                student s1 = new student();
+                s1.displaystudentdetals();
+                student s2 = new student(321, "sandy", 30000);
+                s2.displaystudentdetals();
+
+
+
+
+                // employee emp = new employee();
+                //emp.Displayemp();
+                //employee  emp2= new employee();
+                //emp2.Displayemp();
 
                 //employee abj=new employee(12,"sandeep",1000);
                 //abj.displayemp();
